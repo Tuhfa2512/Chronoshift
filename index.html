@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoShift 🌍</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <div class="container">
+    <!-- Logo -->
+    <h1 class="logo">🌍 <span class="gradient-text">ChronoShift</span></h1>
+    <p class="tagline">Convert time from any city or country to anywhere in the world</p>
+
+    <!-- Time Input -->
+    <label for="timeInput">Enter Time:</label>
+    <input type="time" id="timeInput" required>
+
+    <!-- From Zone -->
+    <label for="fromZone">From Time Zone / Country:</label>
+    <input type="text" id="fromZone" list="zonesList" placeholder="Type a city or country">
+    <datalist id="zonesList"></datalist>
+
+    <!-- To Zone -->
+    <label for="toZone">To Time Zone / Country:</label>
+    <input type="text" id="toZone" list="zonesList2" placeholder="Type a city or country">
+    <datalist id="zonesList2"></datalist>
+
+    <!-- Convert Button -->
+    <button id="convertBtn">Convert Time</button>
+
+    <!-- Result -->
+    <div id="result"></div>
+    </div>
+
+    
+
+
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
+
